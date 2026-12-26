@@ -1,5 +1,3 @@
-# ai-red-team-guide
-
 # AI Red-Teaming for Beginners
 
 A one-hour exercise for finding the weak spots in an AI chatbot. No coding needed.
